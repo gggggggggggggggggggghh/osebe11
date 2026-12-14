@@ -1,0 +1,181 @@
+/* Базові налаштування та кольори */
+:root {
+    --bg-color: #0f1115;
+    --card-bg: #181b21;
+    --text-main: #f0f2f5;
+    --text-muted: #9ca3af;
+    --accent: #3b82f6; /* Синій акцентний колір */
+    --accent-hover: #2563eb;
+    --border-color: #2a2f3a;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+/* Центрування контенту */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Шапка з фото */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: var(--card-bg);
+    padding: 32px;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+}
+
+.avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%; /* Робить фото круглим */
+    object-fit: cover; /* Щоб фото не розтягувалось */
+    border: 3px solid var(--accent);
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(59, 130, 246, 0.15);
+    color: var(--accent);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.accent {
+    color: var(--accent);
+}
+
+.subtitle {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+}
+
+/* Картки */
+.card {
+    background-color: var(--card-bg);
+    padding: 28px;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+}
+
+h2 {
+    font-size: 1.3rem;
+    margin-bottom: 16px;
+    color: var(--text-main);
+}
+
+/* Сітка для двох колонок */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+/* Список */
+.list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.list li {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.list strong {
+    color: var(--text-main);
+}
+
+/* Теги */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.tag {
+    background-color: #232730;
+    border: 1px solid var(--border-color);
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.note {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* Футер і кнопки */
+.footer {
+    text-align: center;
+    padding: 20px;
+}
+
+.footer p {
+    color: var(--text-muted);
+    margin-bottom: 16px;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    text-decoration: none;
+    background-color: var(--accent);
+    color: white;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--accent-hover);
+}
+
+/* Адаптація для телефонів */
+@media (max-width: 650px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
